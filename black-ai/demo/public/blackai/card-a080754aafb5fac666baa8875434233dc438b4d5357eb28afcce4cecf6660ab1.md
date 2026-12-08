@@ -1,6 +1,6 @@
 # Mourning Moth
 
-[Open in Card Studio](<https://black-ai-creator-card-studio.pyken27.chatgpt.site/#blackai/1/engraved-card/plates-v1/mourning-moth.cathedral.gold.ornate.antique.xk/b233fbc0/studio>) · [Open Showcase](<https://black-ai-creator-card-studio.pyken27.chatgpt.site/#blackai/1/engraved-card/plates-v1/mourning-moth.cathedral.gold.ornate.antique.xk/b233fbc0/showcase>)
+[Open in Card Studio](<https://black-ai-card-demo.pyken27.chatgpt.site/#blackai/1/engraved-card/plates-v1/mourning-moth.cathedral.gold.ornate.antique.xk/b233fbc0/studio>) · [Open Showcase](<https://black-ai-card-demo.pyken27.chatgpt.site/#blackai/1/engraved-card/plates-v1/mourning-moth.cathedral.gold.ornate.antique.xk/b233fbc0/showcase>)
 
 | Setting | Value |
 | --- | --- |

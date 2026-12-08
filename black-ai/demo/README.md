@@ -4,6 +4,16 @@
 
 ![Ram & Cross, a variation on its border, another gothic engraving, and the Moon Cathedral](card-back-edition.webp)
 
+## Draw on the artwork
+
+[Open the drawing pad](https://black-ai-card-demo.pyken27.chatgpt.site/?draw=1). Choose **Draw on card** when editing any card back or engraved front. Draw with a mouse, pen or finger. **Erase** lifts the original print and your strokes. **Restore** brushes the original art back into the area you touch. **Engrave assist** steadies short strokes, tapers the ends of long lines, joins tiny gaps to nearby linework and hatches closed shapes. **Mirror** repeats a stroke on the other side. You can undo a stroke or choose **Start blank** and draw the whole subject yourself.
+
+Choose **Done** to see the result and **Save on GitHub** to keep the editable recipe in your own account. The recipe includes these drawing and eraser marks, so an independent reader can reconstruct the art. For a detailed drawing, **Review on GitHub** opens a new file and copies its full contents for pasting.
+
+![Original Ram and Cross beside the edited ram with a hand-drawn crown and twin thorn branches](hand-drawn-ram.webp)
+
+[Compare the same freehand stroke with Engrave assist off and on](engrave-assist.webp) · [Open the saved hand-drawn example in the GitHub Card Reader](https://black-ai-card-demo.pyken27.chatgpt.site/follow/#blackai-github/1/nekyP%2FHEYMI-Pocket/demo%2Fblack-ai-card-follow/black-ai%2Fdemo%2Fhand-drawn-ram.md) · [Open its recipe and Studio links](hand-drawn-ram.md)
+
 ## Design a card back
 
 Studio opens on **Ram & Cross** in warm bone ink. Choose any of the ten illustrated backs for the original composition. The deck includes five ram-skull designs, Moon Compass, Gothic Cross, Thorn Sword, Hourglass and Moon Cathedral.

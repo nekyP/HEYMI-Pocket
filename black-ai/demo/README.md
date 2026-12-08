@@ -4,6 +4,16 @@
 
 ![Ram & Cross, a variation on its border, another gothic engraving, and the Moon Cathedral](card-back-edition.webp)
 
+## Make your own combination
+
+[Open the layer editor](https://black-ai-card-demo.pyken27.chatgpt.site/?layers=1) · [Remix the engraved Vesper Moth](layered-card.md)
+
+![The original Ram & Cross, the same back with a moth emblem, and a fully remixed Vesper Moth](layered-card.webp)
+
+Choose **Card presets** for 34 starting designs per side. **Edit layers** lets you select a pictured part and swap its design. Card backs have a ground, field, emblem, ornaments and frame. Engraved fronts have a ground, field, frame, motif and seal. **Draw on** opens the selected layer. Erasing it shows the artwork underneath. Hide or reset a single layer, or use **Undo preset** to recover the previous card after choosing another starter.
+
+The example changes only the emblem in the middle image. The last image adds a gothic frame, a double halo, soot grain and hanging ornaments. The small paired diamonds are brush marks saved on the ornaments. Opening the recipe in Studio restores the five layers and keeps those marks editable.
+
 ## Draw on the artwork
 
 [Open the drawing pad](https://black-ai-card-demo.pyken27.chatgpt.site/?draw=1). Choose **Draw on card** when editing any card back or engraved front. Draw with a mouse, pen or finger. **Erase** lifts the original print and your strokes. **Restore** brushes the original art back into the area you touch. **Engrave assist** steadies short strokes, tapers the ends of long lines, joins tiny gaps to nearby linework and hatches closed shapes. **Mirror** repeats a stroke on the other side. You can undo a stroke or choose **Start blank** and draw the whole subject yourself.

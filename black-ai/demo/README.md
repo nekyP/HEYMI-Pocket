@@ -19,6 +19,8 @@ To copy this sample directly on GitHub, open the [Mourning Moth recipe](../cards
 
 ## Read from a second artifact
 
+The [Vigil Bell recipe](first-run.md) was created in the public Studio with a thorn frame and oxblood inlay. [Open its fixed Showcase](https://black-ai-card-demo.pyken27.chatgpt.site/#blackai/1/engraved-card/plates-v1/vigil-bell.thorn.oxblood.ornate.antique.hvy29o/b9beae19/showcase) or [read the committed file from GitHub](https://black-ai-card-demo.pyken27.chatgpt.site/follow/#blackai-github/1/nekyP%2FHEYMI-Pocket/demo%2Fblack-ai-card-follow/black-ai%2Fdemo%2Ffirst-run.md).
+
 [Read the current Mourning Moth from GitHub](https://black-ai-card-demo.pyken27.chatgpt.site/follow/#blackai-github/1/nekyP%2FHEYMI-Pocket/demo%2Fblack-ai-card-follow/black-ai%2Fcards%2Fcurrent.md) · [Raw public recipe](https://raw.githubusercontent.com/nekyP/HEYMI-Pocket/refs/heads/demo/black-ai-card-follow/black-ai/demo/public/blackai/card-a080754aafb5fac666baa8875434233dc438b4d5357eb28afcce4cecf6660ab1.md)
 
 The fixed Showcase reproduces the engraving encoded in its link. The reader uses the repository, branch and filename to look up the current card. Saving or reading a recipe requires no project download or desktop installation.

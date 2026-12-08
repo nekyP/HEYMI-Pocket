@@ -1,13 +1,13 @@
-# Mourning Moth
+# Hollow Key
 
-[Open in Card Studio](<https://black-ai-creator-card-studio.pyken27.chatgpt.site/#blackai/1/engraved-card/plates-v1/mourning-moth.cathedral.gold.ornate.antique.xk/b233fbc0/studio>) · [Open Showcase](<https://black-ai-creator-card-studio.pyken27.chatgpt.site/#blackai/1/engraved-card/plates-v1/mourning-moth.cathedral.gold.ornate.antique.xk/b233fbc0/showcase>)
+[Open in Card Studio](<https://black-ai-creator-card-studio.pyken27.chatgpt.site/#blackai/1/engraved-card/plates-v1/hollow-key.thorn.oxblood.ornate.antique.1s6/315058f0/studio>) · [Open Showcase](<https://black-ai-creator-card-studio.pyken27.chatgpt.site/#blackai/1/engraved-card/plates-v1/hollow-key.thorn.oxblood.ornate.antique.1s6/315058f0/showcase>)
 
 | Setting | Value |
 | --- | --- |
 | Renderer | `black-ai-browser-plates-v1` |
-| Motif | mourning-moth |
-| Frame | cathedral |
-| Inlay | gold |
+| Motif | hollow-key |
+| Frame | thorn |
+| Inlay | oxblood |
 | Detail | ornate |
 | Finish | antique |
-| Seed | 1208 |
+| Seed | 2310 |

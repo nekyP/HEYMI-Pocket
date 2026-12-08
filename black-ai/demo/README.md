@@ -1,12 +1,20 @@
 # Black AI Card Studio
 
-[Design a card](https://black-ai-card-demo.pyken27.chatgpt.site/) · [Open the saved Bone Dragon in the GitHub Card Reader](https://black-ai-card-demo.pyken27.chatgpt.site/follow/#blackai-github/1/nekyP%2FHEYMI-Pocket/demo%2Fblack-ai-card-follow/black-ai%2Fdemo%2Fbone-dragon.md)
+[Open the card-back editor](https://black-ai-card-demo.pyken27.chatgpt.site/) · [Open Ram & Cross](https://black-ai-card-demo.pyken27.chatgpt.site/#blackai/3/card-back/reference-v1/ram-cross.original.bone.none/d6204466/studio) · [View the Thorn Sword with the Astrolabe border](https://black-ai-card-demo.pyken27.chatgpt.site/#blackai/3/card-back/reference-v1/thorn-sword.astrolabe.bone.none/472b2392/showcase)
 
-![Mourning Moth, Dire Wolf, Coiled Serpent and Bone Dragon printed with four combinations of frame, field and paper](engraving-options.png)
+![Ram & Cross, a variation on its border, another gothic engraving, and the Moon Cathedral](card-back-edition.webp)
 
-## Design an engraving
+## Design a card back
 
-Choose a picture from the motif gallery. Try the same subject on another paper or with a different frame, inlay or engraved background. The print updates as you choose. Open **Field, seal and finish** to choose a seal or draw your own on the 8 × 8 grid. Choose **Apply seal** to print your mark on the card. **New variation** changes the seed while keeping your choices. The eight controls, including the ten subjects, together offer 23,040 preset combinations before seed variations and personal seals.
+Studio opens on **Ram & Cross** in warm bone ink. Choose any of the ten illustrated backs for the original composition. The deck includes five ram-skull designs, Moon Compass, Gothic Cross, Thorn Sword, Hourglass and Moon Cathedral.
+
+Choose **Cloister** for pointed corner tracery, or **Astrolabe** for an orbital ring and compass ticks. **Original** restores the reference composition. Try Bone, Silver or Parchment ink. **Draw your own seal** lets you cut and apply a personal 8 × 8 mark. **New variation** changes the border or ink while keeping the central artwork and personal seal. The saved recipe reopens all four choices in Studio, Showcase or the GitHub Card Reader.
+
+[Read the Ram & Cross recipe](ram-cross.md) · [Read the reframed Thorn Sword recipe](thorn-sword.md) · [Open the default saved card in the reader](https://black-ai-card-demo.pyken27.chatgpt.site/follow/)
+
+## Design an engraved front
+
+Choose **Engraved fronts** to create a creature or object card. The ten illustrated motifs can be combined with a frame, inlay, field, seal, paper, detail and finish. The front editor offers 23,040 preset combinations before seed variations or personal seals. The earlier examples below reopen with their original artwork.
 
 ## Keep a card in your GitHub account
 

@@ -4,6 +4,14 @@
 
 ![Ram & Cross, a variation on its border, another gothic engraving, and the Moon Cathedral](card-back-edition.webp)
 
+## Edit the pieces of a card
+
+[Open the part editor](https://black-ai-card-demo.pyken27.chatgpt.site/?parts=1) · [Open the saved modular ram](modular-ram.md)
+
+![The original ram, a single coiled left horn, and a trefoil added to the upper cross](modular-ram.webp)
+
+Choose a card, then select **Edit card parts**. Pick an engraved piece directly on the print or choose its thumbnail. The Ram & Cross has separate horns, a skull and two crosses. The Mourning Moth has four independently editable wings, two antennae and a body. Each piece has its own form choices. Drag a piece or adjust width, height and rotation. **Draw on** attaches new ink and erasures to that piece, so they move with it. **Reset part** restores the piece’s original form and placement. Saving the Markdown to your GitHub account preserves those settings and strokes.
+
 ## Make your own combination
 
 [Open the layer editor](https://black-ai-card-demo.pyken27.chatgpt.site/?layers=1) · [Remix the engraved Vesper Moth](layered-card.md)

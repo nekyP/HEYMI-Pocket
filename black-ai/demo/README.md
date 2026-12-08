@@ -6,6 +6,8 @@
 
 ## Edit the pieces of a card
 
+Open the [Moon Compass with its east lance selected](https://black-ai-card-demo.pyken27.chatgpt.site/#blackai/6/parts/3/card-back/reference-v1/moon-compass.original.bone.none/emblem~east~lance~0~0~0~100~100~1~/f3deee09/studio) to compare Lance, Forked and Pierced cuts in the same joint. Move the compass hub to carry all four needles. Drag a needle away and choose **Reconnect to compass hub** to seat it again. [See the cuts side by side](moon-compass-joints.webp).
+
 [Open the part editor](https://black-ai-card-demo.pyken27.chatgpt.site/?parts=1) · [Open the saved modular ram](modular-ram.md)
 
 ![The original ram, a single coiled left horn, and a trefoil added to the upper cross](modular-ram.webp)

@@ -13,3 +13,9 @@ The image above is a fixed preview. The [current card recipe](../cards/current.m
 The recipe and this image are public. The interactive viewer is a private ChatGPT Site and requires an account with access. If signing in takes you to Studio's home page, open the viewer link again.
 
 [View the original Hollow Key recipe](https://github.com/nekyP/HEYMI-Pocket/blob/abed9d67aacd4421126ed6158597db757d294325/black-ai/cards/current.md) · [Open the Mourning Moth snapshot](https://black-ai-creator-card-studio.pyken27.chatgpt.site/#blackai/1/engraved-card/plates-v1/mourning-moth.cathedral.gold.ornate.antique.xk/b233fbc0/showcase)
+
+## Read this card from another artifact
+
+[Open Mourning Moth in Shared Showcase](https://black-ai-creator-card-studio.pyken27.chatgpt.site/shared/#blackai-share/1/https%3A%2F%2Fraw.githubusercontent.com%2FnekyP%2FHEYMI-Pocket%2Frefs%2Fheads%2Fdemo%2Fblack-ai-card-follow%2Fblack-ai%2Fdemo%2Fpublic%2Fblackai%2Fcard-a080754aafb5fac666baa8875434233dc438b4d5357eb28afcce4cecf6660ab1.md) and choose **Start**. Shared Showcase reads the [public Markdown file](public/blackai/card-a080754aafb5fac666baa8875434233dc438b4d5357eb28afcce4cecf6660ab1.md) from this demo branch and checks its card ID before rendering. A reader can also fetch the [raw recipe](https://raw.githubusercontent.com/nekyP/HEYMI-Pocket/refs/heads/demo/black-ai-card-follow/black-ai/demo/public/blackai/card-a080754aafb5fac666baa8875434233dc438b4d5357eb28afcce4cecf6660ab1.md) directly. The file contains the same Mourning Moth already pictured above. It holds no account token or image upload.
+
+The interactive Showcase uses the Studio’s existing Site access. Anyone can read the Markdown or view the image on GitHub. In Studio, creators can publish their own cards in their own remoteStorage accounts, then stop sharing them there.

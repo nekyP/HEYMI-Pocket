@@ -14,6 +14,9 @@ Open the [Moon Compass with its east lance selected](https://black-ai-card-demo.
 
 Choose a card, then select **Edit card parts**. Pick an engraved piece directly on the print or choose its thumbnail. The Ram & Cross has separate horns, a skull and two crosses. The Mourning Moth has four independently editable wings, two antennae and a body. Each piece has its own form choices. Drag a piece or adjust width, height and rotation. **Draw on** attaches new ink and erasures to that piece, so they move with it. **Reset part** restores the piece’s original form and placement. Saving the Markdown to your GitHub account preserves those settings and strokes.
 
+
+Resizing and dragging respect the inside edge of the selected frame. A piece that reaches the edge stops with its tip visible. For an older card with an oversized piece, select the piece and choose **Fit inside border**. [Try the ram’s left horn](https://black-ai-card-demo.pyken27.chatgpt.site/#blackai/6/parts/3/card-back/reference-v1/ram-cross.original.bone.none/emblem~left-horn~original~0~0~0~135~100~1~/197c4616/studio) or [try the moth’s left forewing](https://black-ai-card-demo.pyken27.chatgpt.site/#blackai/6/parts/2/engraved-card/plates-v2/mourning-moth.cathedral.gold.ornate.antique.rose-window.eye.midnight.xk/motif~left-forewing~original~0~0~0~143~100~1~/639da5c7/studio). [See both cards before and after](card-border-fit.webp).
+
 ## Make your own combination
 
 [Open the layer editor](https://black-ai-card-demo.pyken27.chatgpt.site/?layers=1) · [Remix the engraved Vesper Moth](layered-card.md)
